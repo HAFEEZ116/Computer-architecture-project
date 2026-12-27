@@ -1,0 +1,13 @@
+trace,parameters,accesses
+matrix_ijk_64,"n=64, seeds=1,2",528384
+matrix_ikj_64,"n=64, seeds=1,2",790528
+matrix_ijk_128,"n=128, seeds=1,2",4210688
+matrix_ikj_128,"n=128, seeds=1,2",6307840
+array_10000,"size=10000, passes=3, seed=3",30000
+linkedlist_10000,"size=10000, passes=3, seed=3, layout seed=4",60000
+array_50000,"size=50000, passes=3, seed=3",150000
+linkedlist_50000,"size=50000, passes=3, seed=3, layout seed=4",300000
+mergesort_10000,"size=10000, seed=5",654953
+quicksort_10000,"size=10000, seed=5",400163
+mergesort_20000,"size=20000, seed=5",1409792
+quicksort_20000,"size=20000, seed=5",896373

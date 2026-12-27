@@ -1,6 +1,6 @@
 # Configurable Cache Simulator
 
-COAL assignment: a cache simulator in Python, with workloads, traces,
+Computer Architecture assignment: a cache simulator in Python, with workloads, traces,
 experiments, graphs and a report.
 
 ## Features
